@@ -1,0 +1,20 @@
+Package: assalah
+Architecture: all
+Version: 0.2.0~beta8
+Priority: optional
+Section: utils
+Maintainer: Assalah Beta <https://github.com/prof-abdelrahman/Assalah-Beta/issues>
+Installed-Size: 23764
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.6), gir1.2-gweather-4.0, gir1.2-geoclue-2.0, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gsettings-desktop-schemas
+Recommends: gnome-shell-extension-appindicator, geoclue-2.0
+Filename: ./assalah_0.2.0~beta8_all.deb
+Size: 22524692
+MD5sum: 745f7ef87e156366c492c91668286ac3
+SHA1: 5613a50d154c79e4d695d8ea808e59af2a715b94
+SHA256: 7f971451f74013ae25335dac7fd92a50626d6d2f098ccafff8d493655520a19a
+SHA512: b79a4ef1bdcedcf6ae7b685aee17f65fbde8c1a47fa53ef934c1c08614d45a24e9c6766e4c88235eec83662f75b3e2ee4d693cd7f545571b99da5830182a9134
+Homepage: https://github.com/prof-abdelrahman/Assalah-Beta
+Description: Prayer times, athan and qibla
+ Shows the prayer times, counts down to the next prayer and to the iqamah,
+ and plays the athan. Everything is calculated on your computer.
+
